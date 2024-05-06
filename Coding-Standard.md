@@ -1,5 +1,3 @@
-# Coding Standards
-
 Stuff about our coding standards
 
 ## Solidity Coding Standards
