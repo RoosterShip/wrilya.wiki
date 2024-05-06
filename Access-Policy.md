@@ -1,3 +1,1 @@
-# Access Policy
-
 How to get admin/maintainer/writer access to the Github repository...
